@@ -8,6 +8,10 @@ const DEFAULTS = {
 };
 let data = structuredClone(DEFAULTS);
 const $ = id => document.getElementById(id);
+const addButton = $("add");
+addButton.title = "Tambah Butang";
+addButton.setAttribute("aria-label", "Tambah Butang");
+addButton.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>';
 const editor = $("editor");
 function notify(message) { $("notice").textContent = message; }
 function render() {
