@@ -121,7 +121,6 @@
       b.style.background=/^#[0-9a-f]{6}$/i.test(item.color||"")?item.color:"#2563eb";
       b.addEventListener("click",()=>insertText(item.text||"")); list.append(b);
     });
-    panel.querySelector(".qtf-count").textContent=snippets.length+" butang";
     setCollapsed(!!settings.collapsed,false); updatePosition(); updateStatus();
   }
   function setCollapsed(value,save=true) {
