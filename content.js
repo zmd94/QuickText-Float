@@ -57,22 +57,23 @@
     shadow = host.attachShadow({ mode: "closed" });
     const style = document.createElement("style");
     style.textContent = `
-      :host{all:initial}*{box-sizing:border-box}
-      .qtf-panel{position:fixed;top:${settings.panelPosition.top}px;right:${settings.panelPosition.right}px;width:${settings.panelWidth}px;max-width:calc(100vw - 16px);color:#172033;background:rgba(255,255,255,var(--qtf-opacity,1));border:1px solid #94a3b866;border-radius:13px;box-shadow:0 8px 28px #0f172a38;overflow:hidden;font:13px/1.4 Arial,sans-serif;backdrop-filter:blur(10px)}
+      :host{all:initial}*{box-sizing:border-box;font-family:Inter,"Segoe UI",Arial,sans-serif}
+      .qtf-panel{position:fixed;top:${settings.panelPosition.top}px;right:${settings.panelPosition.right}px;width:${settings.panelWidth}px;max-width:calc(100vw - 16px);color:#172033;background:rgba(255,255,255,var(--qtf-opacity,1));border:1px solid #94a3b866;border-radius:13px;box-shadow:0 8px 28px #0f172a38;overflow:hidden;font:13px/1.4 Inter,"Segoe UI",Arial,sans-serif;backdrop-filter:blur(10px)}
       .qtf-head{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:9px 10px;background:#f1f5f9;cursor:grab;user-select:none;border-bottom:1px solid #cbd5e1}
       .qtf-head:active{cursor:grabbing}.qtf-brand{font-weight:700;font-size:12px;letter-spacing:.2px}
       .qtf-actions{display:flex;gap:5px}.qtf-icon{border:0;background:transparent;color:#334155;cursor:pointer;width:26px;height:25px;border-radius:6px;font-size:16px}
       .qtf-icon:hover{background:#e2e8f0}.qtf-list{padding:8px;display:grid;grid-template-columns:1fr;gap:6px;max-height:min(55vh,420px);overflow:auto}
-      .qtf-snippet{width:100%;min-height:32px;border:0;border-radius:7px;color:white;font:700 12px/1.3 Arial,sans-serif;text-align:left;padding:8px 10px;cursor:pointer;overflow-wrap:anywhere}
+      .qtf-snippet{width:100%;min-height:32px;border:0;border-radius:7px;color:white;font:700 12px/1.3 Inter,"Segoe UI",Arial,sans-serif;text-align:left;padding:8px 10px;cursor:pointer;overflow-wrap:anywhere}
       .qtf-snippet:hover{filter:brightness(1.08)}.qtf-footer{padding:6px 9px 8px;color:#64748b;font-size:10px;display:flex;justify-content:space-between;gap:8px}
       .qtf-status{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.qtf-empty{color:#64748b;padding:12px 8px;text-align:center}
-      .qtf-collapsed{position:fixed;top:${settings.panelPosition.top}px;right:${settings.panelPosition.right}px;width:46px;height:46px;border:0;border-radius:50%;background:#1d4ed8;color:white;box-shadow:0 6px 20px #0f172a47;font:700 18px Arial;cursor:pointer}
+      .qtf-collapsed{position:fixed;top:${settings.panelPosition.top}px;right:${settings.panelPosition.right}px;width:46px;height:46px;border:0;border-radius:50%;background:#1d4ed8;color:white;box-shadow:0 6px 20px #0f172a47;font:700 18px Inter,"Segoe UI",Arial,sans-serif;cursor:pointer}
       .qtf-small .qtf-snippet{min-height:27px;padding:6px 8px;font-size:11px}.qtf-large .qtf-snippet{min-height:39px;padding:10px 12px;font-size:13px}
     `;
     panel = document.createElement("section");
     panel.className = "qtf-panel";
     const versionParts = (chrome.runtime.getManifest().version || "1.0").split(".");
-    const displayVersion = versionParts.slice(0, 2).join(".");\n    panel.innerHTML = `<div class="qtf-head"><span class="qtf-brand">QuickText Float v${displayVersion}</span><span class="qtf-actions"><button class="qtf-icon qtf-settings" title="Tetapan">⚙</button><button class="qtf-icon qtf-collapse" title="Kecilkan panel">−</button></span></div><div class="qtf-list"></div><div class="qtf-footer"><span class="qtf-status">Pilih ruang input</span></div>`;
+    const displayVersion = versionParts.slice(0, 2).join(".");
+    panel.innerHTML = `<div class="qtf-head"><span class="qtf-brand">QuickText Float v${displayVersion}</span><span class="qtf-actions"><button class="qtf-icon qtf-settings" title="Tetapan">⚙</button><button class="qtf-icon qtf-collapse" title="Kecilkan panel">−</button></span></div><div class="qtf-list"></div><div class="qtf-footer"><span class="qtf-status">Pilih ruang input</span></div>`;
     collapsedButton = document.createElement("button");
     collapsedButton.className = "qtf-collapsed"; collapsedButton.textContent = "Q";
     collapsedButton.title = "Buka QuickText Float";
