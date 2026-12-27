@@ -1,1 +1,114 @@
-IyBRdWlja1RleHQgRmxvYXQKCkNocm9tZS9FZGdlIE1hbmlmZXN0IFYzIGV4dGVuc2lvbiBmb3IgcmV1c2FibGUgdGV4dCBidXR0b25zIGluIGEgZHJhZ2dhYmxlIGZsb2F0aW5nIHBhbmVsLgoKIyMgSW5zdGFsbCAoRGV2ZWxvcGVyIG1vZGUpCgoxLiBFeHRyYWN0IGBxdWlja3RleHQtZmxvYXQuemlwYCB0byBhIGZvbGRlci4KMi4gT3BlbiBgY2hyb21lOi8vZXh0ZW5zaW9uc2AgaW4gQ2hyb21lIG9yIGBlZGdlOi8vZXh0ZW5zaW9uc2AgaW4gRWRnZS4KMy4gRW5hYmxlICoqRGV2ZWxvcGVyIG1vZGUqKi4KNC4gQ2hvb3NlICoqTG9hZCB1bnBhY2tlZCoqLgo1LiBTZWxlY3QgdGhlIGV4dHJhY3RlZCBgcXVpY2t0ZXh0LWZsb2F0YCBmb2xkZXIuCjYuIE9wZW4gYSBub3JtYWwgd2Vic2l0ZSBhbmQgdXNlIHRoZSBmbG9hdGluZyBRIHBhbmVsLgo3LiBPcGVuIGV4dGVuc2lvbiBzZXR0aW5ncyB0byBhZGQsIGVkaXQsIGR1cGxpY2F0ZSwgZGVsZXRlLCBleHBvcnQgb3IgaW1wb3J0IHNuaXBwZXRzLgoKIyMgQ3VycmVudCBmdW5jdGlvbmFsaXR5CgotIERyYWdnYWJsZSBzaW5nbGUgZmxvYXRpbmcgcGFuZWw7IHJlbWVtYmVycyBpdHMgcG9zaXRpb24uCi0gRXhwYW5kZWQgYW5kIGNvbGxhcHNlZCBzdGF0ZXMuCi0gVW5saW1pdGVkIHVzZXItY3JlYXRlZCBzbmlwcGV0cyAocHJhY3RpY2FsIGJyb3dzZXIvZGV2aWNlIGxpbWl0cyBzdGlsbCBhcHBseSkuCi0gUGVyLWJ1dHRvbiBsYWJlbCwgdGV4dCBhbmQgY29sb3IuCi0gTG9jYWwgcGVyc2lzdGVuY2UgdXNpbmcgYGNocm9tZS5zdG9yYWdlLmxvY2FsYC4KLSBJbXBvcnQvZXhwb3J0IEpTT04gYmFja3VwLgotIFN1cHBvcnRzIHN0YW5kYXJkIHRleHQgaW5wdXRzLCB0ZXh0YXJlYXMgYW5kIG1hbnkgYGNvbnRlbnRlZGl0YWJsZWAgZWRpdG9ycy4KLSBDb250ZW50IHNjcmlwdHMgYXJlIGRlY2xhcmVkIGZvciBhbGwgZnJhbWVzIG9uIG1hdGNoaW5nIHdlYiBwYWdlcy4KCiMjIEltcG9ydGFudCBsaW1pdGF0aW9ucwoKLSBCcm93c2VyLXByb3RlY3RlZCBwYWdlcyBzdWNoIGFzIGBjaHJvbWU6Ly9gLCBicm93c2VyIHN0b3JlcywgYW5kIHNvbWUgUERGIHZpZXdlcnMgY2Fubm90IGhvc3QgZXh0ZW5zaW9uIG92ZXJsYXlzLgotIFNvbWUgd2Vic2l0ZXMgdXNlIGNhbnZhcy1iYXNlZCBlZGl0b3JzLCBjbG9zZWQgc2hhZG93IHJvb3RzLCBjcm9zcy1vcmlnaW4gZnJhbWVzLCBvciBjdXN0b20gaW5wdXQgaGFuZGxpbmcuIENvbXBhdGliaWxpdHkgdmFyaWVzLiBTcHJlYWRzaGVldCBhcHBzIHN1Y2ggYXMgR29vZ2xlIFNoZWV0cyBtYXkgZXhwb3NlIGFuIGludGVybmFsIGVkaXRvciB0aGF0IGNoYW5nZXMgYmV0d2VlbiB2ZXJzaW9uczsgdGVzdCBvbiB0aGUgdGFyZ2V0IGFwcC4KLSBJbnNlcnRpbmcgdGV4dCBpbnRvIGEgcmljaC10ZXh0IGVkaXRvciB1c2VzIHRoZSBicm93c2VyIGVkaXRpbmcgY29tbWFuZCB3aGVyZSBhdmFpbGFibGUuIFdlYnNpdGUtc3BlY2lmaWMgZWRpdG9yIGZyYW1ld29ya3MgbWF5IGhhbmRsZSBpbnB1dCBkaWZmZXJlbnRseS4KLSBUaGlzIHZlcnNpb24gcmVtZW1iZXJzIHRoZSBsYXN0IGRldGVjdGVkIGVkaXRhYmxlIGVsZW1lbnQgaW4gZWFjaCBmcmFtZS4gVGhlIG92ZXJsYXkgaXMgaW5qZWN0ZWQgcGVyIGZyYW1lOyBhIGZyYW1lLXNwZWNpZmljIG92ZXJsYXkgbWF5IGFwcGVhciBpbnNpZGUgZW1iZWRkZWQgZWRpdG9ycy4KLSBgPGFsbF91cmxzPmAgYWNjZXNzIGlzIHJlcXVpcmVkIGZvciB0aGUgb3ZlcmxheSB0byB3b3JrIG9uIHdlYnNpdGVzLiBUaGUgYnJvd3NlciBhc2tzIHRoZSB1c2VyIHRvIGdyYW50L2FsbG93IHRoaXMgYWNjZXNzIGR1cmluZyBpbnN0YWxsYXRpb24uCi0gTm8gZGF0YSBpcyBzZW50IHRvIGFuIGV4dGVybmFsIHNlcnZlci4gU25pcHBldHMgYW5kIHNldHRpbmdzIHJlbWFpbiBpbiBicm93c2VyIGxvY2FsIHN0b3JhZ2UuCgojIyBQcml2YWN5CgpUaGlzIGV4dGVuc2lvbiByZWFkcyBvbmx5IHRoZSBlZGl0YWJsZSBlbGVtZW50IHRoZSB1c2VyIGludGVyYWN0cyB3aXRoIGluIG9yZGVyIHRvIGluc2VydCB0aGUgc2VsZWN0ZWQgc25pcHBldC4gSXQgZG9lcyBub3QgY29sbGVjdCBvciB0cmFuc21pdCBwYWdlIGNvbnRlbnRzLgo=
+# QuickText Float
+
+**QuickText Float** is a browser extension that adds a movable floating panel of reusable text buttons to supported webpages. Click a text field, textarea, chat input, or supported editable area, then click one of your saved buttons to insert its text.
+
+It is useful for greetings, standard replies, notices, signatures, templates, and other text you type repeatedly.
+
+## Features
+
+- **Floating overlay:** A compact panel stays visible over supported webpages.
+- **Active field detection:** Remembers the editable field you last clicked or focused.
+- **One-click insertion:** Inserts the saved text at the current cursor or replaces selected text.
+- **Drag to move:** Move the panel by dragging its header. Its position is remembered.
+- **Collapse and reopen:** Minimise the panel to a small **Q** button and reopen it when needed.
+- **Custom text buttons:** Add, edit, duplicate, and delete as many snippets as you need. Practical limits depend on browser storage and device resources.
+- **Personalisation:** Choose a label, saved text, and colour for each button.
+- **Panel settings:** Adjust panel width, button size, and opacity.
+- **Backup and restore:** Export all snippets and settings to JSON, then import the backup later.
+- **Local storage:** Your snippets and preferences are stored in the browser using `chrome.storage.local`.
+
+## Example buttons
+
+| Label | Text inserted |
+| --- | --- |
+| SALAM | Assalamualaikum |
+| TERIMA KASIH | Terima kasih atas makluman. |
+| SEMAK | Mohon semak semula. |
+| SIGNATURE | Your frequently used signature |
+
+You can change these examples or create your own.
+
+## Installation (Chrome and Microsoft Edge)
+
+QuickText Float is currently distributed as an unpacked extension for Chromium-based browsers.
+
+1. Download the ZIP package from the repository's **Releases** page, when a release is available.
+2. Extract the ZIP file to a folder on your computer. Keep that folder in a permanent location.
+3. Open the extensions page:
+   - Chrome: `chrome://extensions`
+   - Microsoft Edge: `edge://extensions`
+4. Turn on **Developer mode**.
+5. Click **Load unpacked**.
+6. Select the extracted `quicktext-float` folder — the folder containing `manifest.json`.
+7. Refresh webpages that were already open before installation.
+
+## How to use QuickText Float
+
+### Add a text button
+
+1. Click the QuickText Float icon in your browser toolbar.
+2. Choose **Buka tetapan butang** (Open button settings).
+3. Click **Tambah butang** (Add button).
+4. Enter a button label, the text to insert, and a colour.
+5. Click **Simpan** (Save).
+
+### Insert saved text
+
+1. Open a webpage where you want to type.
+2. Click inside the textbox, textarea, chat input, or supported editable area.
+3. Click the relevant button in the floating QuickText Float panel.
+4. The saved text is inserted at the active cursor. If text is selected, the selected text is replaced.
+
+**Tip:** If nothing is inserted, click inside the target writing area again to make it active, then click the snippet button.
+
+### Move or minimise the panel
+
+- Drag the panel by its top header to move it.
+- Click **−** to minimise it.
+- Click the floating **Q** button to reopen it.
+
+### Manage your buttons
+
+Open the settings page to **Edit**, **Salin** (duplicate), or **Padam** (delete) a button.
+
+### Back up or restore your snippets
+
+In settings, click **Eksport JSON** to download a backup. To restore it, click **Import JSON** and select a previously exported QuickText Float backup file.
+
+## Compatibility and limitations
+
+QuickText Float is designed for **Google Chrome and Microsoft Edge**.
+
+It supports standard text inputs, textareas, and many `contenteditable` editors. It cannot work on every webpage:
+
+- Browser-protected pages such as `chrome://extensions`, browser stores, and some PDF viewers do not allow extensions to inject overlays.
+- Some websites use custom editors, canvas-based input, closed shadow DOM, or embedded cross-origin frames. These may prevent the extension from detecting the writing area or inserting text.
+- Web apps may change their editor implementation at any time. Compatibility can vary by website and app version.
+- The extension runs in webpage frames where browser permissions allow it. An embedded editor may behave differently from the main page.
+- There is no fixed snippet count in the extension, but browser storage and device performance impose practical limits.
+
+## Permissions and privacy
+
+QuickText Float uses:
+
+- **Storage** — to save snippets and panel settings locally in the browser.
+- **Website access (`<all_urls>`)** — to show the floating panel and detect the editable area on webpages.
+
+The extension does not send your snippets or webpage text to a QuickText Float server. Your data stays in local browser extension storage unless you choose to export a backup. Exported JSON files are saved using your browser's normal download process.
+
+## Project structure
+
+- `manifest.json` — extension metadata, permissions, and configuration.
+- `content.js` — floating panel, editable-field detection, and text insertion.
+- `background.js` — extension service worker.
+- `popup.html`, `popup.js` — toolbar popup.
+- `options.html`, `options.css`, `options.js` — snippet and settings manager.
+- `icons/` — extension icons.
+
+## Feedback and contributions
+
+Found a bug or have an idea? Open an issue in this repository. Please include your browser name/version, the website or editor involved, and steps to reproduce the issue. Do not include passwords, private messages, or other sensitive page content.
+
+---
+
+**QuickText Float — save it once, insert it with one click.**
