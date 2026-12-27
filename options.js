@@ -30,7 +30,7 @@ function render() {
 }
 async function save() { await chrome.storage.local.set(data); render(); notify("Tetapan berjaya disimpan."); }
 function openEditor(item = null) {
-  $("editorTitle").textContent = item ? "Edit butang" : "Tambah butang";
+  $("editorTitle").textContent = item ? "Edit Butang" : "Tambah Butang";
   $("itemId").value = item?.id || ""; $("label").value = item?.label || "";
   $("text").value = item?.text || ""; $("color").value = item?.color || "#2563eb"; editor.showModal();
 }
@@ -67,5 +67,4 @@ $("import").addEventListener("change", async e => {
   } catch (err) { notify(`Import gagal: ${err.message}`); }
   e.target.value = "";
 });
-$("reset").addEventListener("click", async () => { if (!confirm("Pulihkan semua tetapan dan butang asal?")) return; data = structuredClone(DEFAULTS); await save(); notify("Tetapan asal dipulihkan."); });
 chrome.storage.local.get(DEFAULTS).then(stored => { data = { ...DEFAULTS, ...stored }; if (!Array.isArray(data.snippets)) data.snippets = structuredClone(DEFAULTS.snippets); render(); });
