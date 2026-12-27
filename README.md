@@ -32,15 +32,16 @@ You can change these examples or create your own.
 
 QuickText Float is currently distributed as an unpacked extension for Chromium-based browsers.
 
-1. Download the ZIP package from the repository's **Releases** page, when a release is available.
-2. Extract the ZIP file to a folder on your computer. Keep that folder in a permanent location.
-3. Open the extensions page:
-   - Chrome: `chrome://extensions`
+1. Open this repository: [zmd94/QuickText-Float](https://github.com/zmd94/QuickText-Float).
+2. Click the green **Code** button, then select **Download ZIP**.
+3. Extract the downloaded ZIP file to a folder on your computer. Keep that folder in a permanent location.
+4. Open the extensions page:
+   - Google Chrome: `chrome://extensions`
    - Microsoft Edge: `edge://extensions`
-4. Turn on **Developer mode**.
-5. Click **Load unpacked**.
-6. Select the extracted `quicktext-float` folder — the folder containing `manifest.json`.
-7. Refresh webpages that were already open before installation.
+5. Turn on **Developer mode**.
+6. Click **Load unpacked**.
+7. Select the extracted `QuickText-Float-main` folder (or similarly named repository folder) — the folder that contains `manifest.json`.
+8. Refresh webpages that were already open before installation.
 
 ## How to use QuickText Float
 
@@ -103,7 +104,6 @@ The extension does not send your snippets or webpage text to a QuickText Float s
 - `background.js` — extension service worker.
 - `popup.html`, `popup.js` — toolbar popup.
 - `options.html`, `options.css`, `options.js` — snippet and settings manager.
-- `icons/` — extension icons.
 
 ## Feedback and contributions
 
