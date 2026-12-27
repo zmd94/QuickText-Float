@@ -1,1 +1,29 @@
-ewogICJtYW5pZmVzdF92ZXJzaW9uIjogMywKICAibmFtZSI6ICJRdWlja1RleHQgRmxvYXQiLAogICJ2ZXJzaW9uIjogIjEuMC4wIiwKICAiZGVzY3JpcHRpb24iOiAiRmxvYXRpbmcgdGV4dCBzaG9ydGN1dCBwYW5lbCBmb3IgYnJvd3NlciBpbnB1dCBmaWVsZHMsIGNoYXQgYm94ZXMgYW5kIGVkaXRhYmxlIGFyZWFzLiIsCiAgInBlcm1pc3Npb25zIjogWyJzdG9yYWdlIl0sCiAgImhvc3RfcGVybWlzc2lvbnMiOiBbIjxhbGxfdXJscz4iXSwKICAiYWN0aW9uIjogewogICAgImRlZmF1bHRfdGl0bGUiOiAiUXVpY2tUZXh0IEZsb2F0IiwKICAgICJkZWZhdWx0X3BvcHVwIjogInBvcHVwLmh0bWwiCiAgfSwKICAib3B0aW9uc19wYWdlIjogIm9wdGlvbnMuaHRtbCIsCiAgImNvbnRlbnRfc2NyaXB0cyI6IFsKICAgIHsKICAgICAgIm1hdGNoZXMiOiBbIjxhbGxfdXJscz4iXSwKICAgICAgImpzIjogWyJjb250ZW50LmpzIl0sCiAgICAgICJydW5fYXQiOiAiZG9jdW1lbnRfaWRsZSIsCiAgICAgICJhbGxfZnJhbWVzIjogdHJ1ZQogICAgfQogIF0sCiAgImljb25zIjogewogICAgIjE2IjogImljb25zL2ljb24xNi5wbmciLAogICAgIjQ4IjogImljb25zL2ljb240OC5wbmciLAogICAgIjEyOCI6ICJpY29ucy9pY29uMTI4LnBuZyIKICB9Cn0=
+{
+  "manifest_version": 3,
+  "name": "QuickText Float",
+  "version": "1.0.0",
+  "description": "A movable floating panel of reusable text buttons for webpages.",
+  "permissions": ["storage"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "QuickText Float",
+    "default_popup": "popup.html"
+  },
+  "options_page": "options.html",
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
