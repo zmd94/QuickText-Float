@@ -71,7 +71,8 @@
     `;
     panel = document.createElement("section");
     panel.className = "qtf-panel";
-    const versionParts = (chrome.runtime.getManifest().version || "1.0").split(".");\n    const displayVersion = versionParts.slice(0, 2).join(".");\n    panel.innerHTML = `<div class="qtf-head"><span class="qtf-brand">QuickText Float v${displayVersion}</span><span class="qtf-actions"><button class="qtf-icon qtf-settings" title="Tetapan">⚙</button><button class="qtf-icon qtf-collapse" title="Kecilkan panel">−</button></span></div><div class="qtf-list"></div><div class="qtf-footer"><span class="qtf-status">Pilih ruang input</span></div>`;
+    const versionParts = (chrome.runtime.getManifest().version || "1.0").split(".");
+    const displayVersion = versionParts.slice(0, 2).join(".");\n    panel.innerHTML = `<div class="qtf-head"><span class="qtf-brand">QuickText Float v${displayVersion}</span><span class="qtf-actions"><button class="qtf-icon qtf-settings" title="Tetapan">⚙</button><button class="qtf-icon qtf-collapse" title="Kecilkan panel">−</button></span></div><div class="qtf-list"></div><div class="qtf-footer"><span class="qtf-status">Pilih ruang input</span></div>`;
     collapsedButton = document.createElement("button");
     collapsedButton.className = "qtf-collapsed"; collapsedButton.textContent = "Q";
     collapsedButton.title = "Buka QuickText Float";
