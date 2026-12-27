@@ -11,7 +11,11 @@ label { display:flex; flex-direction:column; gap:7px; font-size:13px; font-weigh
 input,textarea,select { width:100%; border:1px solid #cbd5e1; border-radius:8px; padding:10px; font:inherit; color:#172033; background:white; }
 input[type=color] { height:42px; padding:4px; }
 button,.file-button { border:0; border-radius:8px; padding:10px 14px; font:600 13px Inter,"Segoe UI",Arial,sans-serif; cursor:pointer; }
-.primary { color:white; background:#1d4ed8; } .secondary,.file-button { color:#1e293b; background:#e2e8f0; } .danger { color:#991b1b; background:#fee2e2; }
+.primary { color:white; background:#1d4ed8; }
+.add-icon-button { display:inline-flex; align-items:center; justify-content:center; width:38px; height:38px; padding:0; border:0; border-radius:50%; color:#fff; background:#2563eb; cursor:pointer; transition:background .18s ease,transform .18s ease,box-shadow .18s ease; }
+.add-icon-button:hover { background:#1d4ed8; transform:translateY(-1px); box-shadow:0 4px 10px #2563eb35; }
+.add-icon-button:focus-visible { outline:3px solid #93c5fd; outline-offset:3px; }
+.add-icon-button svg { width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; } .secondary,.file-button { color:#1e293b; background:#e2e8f0; } .danger { color:#991b1b; background:#fee2e2; }
 .snippet-row { display:grid; grid-template-columns:12px minmax(130px,1fr) minmax(160px,2fr) auto; align-items:center; gap:12px; padding:13px 0; border-bottom:1px solid #eef2f7; }
 .swatch { width:12px;height:32px;border-radius:5px; } .snippet-name { font-weight:700; font-size:13px; overflow-wrap:anywhere; }
 .snippet-preview { color:#64748b; font-size:12px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
