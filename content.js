@@ -71,7 +71,7 @@
     `;
     panel = document.createElement("section");
     panel.className = "qtf-panel";
-    panel.innerHTML = `<div class="qtf-head"><span class="qtf-brand">QUICKTEXT FLOAT</span><span class="qtf-actions"><button class="qtf-icon qtf-settings" title="Tetapan">⚙</button><button class="qtf-icon qtf-collapse" title="Kecilkan panel">−</button></span></div><div class="qtf-list"></div><div class="qtf-footer"><span class="qtf-status">Pilih ruang input</span><span class="qtf-count"></span></div>`;
+    const versionParts = (chrome.runtime.getManifest().version || "1.0").split(".");\n    const displayVersion = versionParts.slice(0, 2).join(".");\n    panel.innerHTML = `<div class="qtf-head"><span class="qtf-brand">QuickText Float v${displayVersion}</span><span class="qtf-actions"><button class="qtf-icon qtf-settings" title="Tetapan">⚙</button><button class="qtf-icon qtf-collapse" title="Kecilkan panel">−</button></span></div><div class="qtf-list"></div><div class="qtf-footer"><span class="qtf-status">Pilih ruang input</span></div>`;
     collapsedButton = document.createElement("button");
     collapsedButton.className = "qtf-collapsed"; collapsedButton.textContent = "Q";
     collapsedButton.title = "Buka QuickText Float";
@@ -137,7 +137,7 @@
   function updateStatus() {
     if(!status)return;
     if(!activeTarget||!activeTarget.isConnected){status.textContent="Pilih ruang input";return;}
-    status.textContent=activeTarget.isContentEditable?"Editor teks aktif":activeTarget.tagName.toLowerCase()+" aktif";
+    status.textContent="";
   }
   function insertText(text) {
     if(!activeTarget||!activeTarget.isConnected||!isEditable(activeTarget)){status.textContent="Klik ruang input dahulu";return;}
